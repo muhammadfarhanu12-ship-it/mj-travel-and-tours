@@ -1,0 +1,6 @@
+{
+  "name": "MJ Travel & Tours",
+  "description": "Discover Pakistan, experience the spiritual journey of Umrah, and explore international destinations with MJ Travel & Tours. Customized domestic tours, Umrah packages, holiday planning, and visa guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

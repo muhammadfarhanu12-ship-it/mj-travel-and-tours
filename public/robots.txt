@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://mjtravelandtours.com/sitemap.xml
+Sitemap: https://mjtravelandtours.com/sitemap-pages.xml
+Sitemap: https://mjtravelandtours.com/sitemap-destinations.xml
+Sitemap: https://mjtravelandtours.com/sitemap-packages.xml
+Sitemap: https://mjtravelandtours.com/sitemap-articles.xml
+Sitemap: https://mjtravelandtours.com/sitemap-images.xml
